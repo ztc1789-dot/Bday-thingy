@@ -1,0 +1,127 @@
+
+body{
+  text-align: center;
+  font-family: "Happy Monkey", cursive;
+  background: linear-gradient(#a2d2ff,#EFB0C9  );
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+#profile{
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: #EFB0C9 solid 2px;
+}
+
+h1, h2, h3, h4, p{
+
+  text-shadow: 1px 1px 1px black;
+}
+
+h2, h4 {
+ ;
+
+}
+
+#age {
+  background: #EFB0C9;
+  padding: 10px ;
+  border-radius: 10%;
+}
+
+#birthdate {
+  background: #EFB0C9;
+  padding: 10px ;
+  border-radius: 10%;
+
+}
+
+#header{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#gift-section{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+}
+
+#gift-title{
+  margin-bottom: 10px;
+  
+}
+
+#gift-hint{
+  margin-top: 0px;
+}
+
+.gift-meme{
+  margin: 0 auto;
+  width: 400px;
+  height: 400px;
+  border: 6px solid white;
+  border-radius: 10px;
+  background-image: url("Images/Gift.webp");
+  background-size: cover;
+}
+
+#gift-meme1:hover{
+
+  margin: 20px ;
+  background-image: url("Images/shiba\ smile.jpg");
+}
+
+#gift-meme2:hover{
+
+  margin: 20px ;
+  background-image: url("Images/shiba\ surprised.webp");
+}
+
+#gift-meme3:hover{
+
+  margin: 20px ;
+  background-image: url("Images/hotdog.jpg");
+}
+
+#gift-meme4:hover{
+
+  margin: 20px ;
+  background-image: url("Images/keroro.png");
+}
+
+#gift-meme5{
+  margin: 0 auto;
+  width: 400px;
+  height: 200px;
+  border: 6px solid white;
+  border-radius: 10px;
+  background-image: url("Images/Gift.webp");
+  background-size: cover;
+}
+
+#gift-meme5:hover{
+
+  margin: 20px ;
+  background-image: url("https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdmVqcDBvM2Z2b3k2OGo3M2Nkendub2Z2ZWw4ZzgwMzh5YmpkYTBvOSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/GCLlQnV7wzKLu/giphy.gif");
+}
+
+#footnote{
+
+  width: 400px;
+  margin: 40px auto 20px;
+  font-style: italic;
+}
+
+a {
+  color: white;
+  
+}
